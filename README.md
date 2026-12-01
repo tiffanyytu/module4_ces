@@ -173,4 +173,4 @@ The `cad/` folder contains the .stl files for the umbrella servo horn and for th
 
 For more information about the artistic vision, development process, technical implementation, 3D modeling, debugging, and AI support used during the project, see the full blog post:
 
-[Read the full project blog post](YOUR_BLOG_POST_URL)
+https://app.notion.com/p/Module-4-af04a92f475b828e89d801e1ec6f87c4
