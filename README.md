@@ -153,33 +153,7 @@ The servo remains visible so that the umbrella can rotate freely and act as the 
 
 ## CAD Files
 
-The `cad/` folder contains:
-
-```text
-umbrella_servo_horn.stl
-enclosure.stl
-onshape-links.md
-```
-
-The Onshape document links can be included in `onshape-links.md` so the original parametric models can also be viewed.
-
-## Project Structure
-
-```text
-umbrella-weather-notifier/
-├── README.md
-├── code/
-│   └── umbrella_weather_notifier.ino
-├── cad/
-│   ├── umbrella_servo_horn.stl
-│   ├── enclosure.stl
-│   └── onshape-links.md
-└── media/
-    ├── demo.gif
-    ├── final-device.jpg
-    ├── servo-horn.jpg
-    └── enclosure.jpg
-```
+The `cad/` folder contains the .stl files for the umbrella servo horn and for the enclosure stand.
 
 ## Visual Documentation
 
