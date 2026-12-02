@@ -14,7 +14,7 @@ Instead of displaying only a numerical forecast, the project converts precipitat
 
 The built-in T-Display also shows the current temperature, precipitation probability, and recommendation.
 
-![Demo](media/demo.gif)
+![Demo](media/mod4demo.gif)
 
 ## Design Goal
 
